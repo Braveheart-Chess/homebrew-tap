@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/Braveheart-Chess/homebrew-tap/compare/v0.1.2...v0.1.3) (2026-11-30)
+
+
+### Documentation
+
+* **repo:** name JWall Engineering LLC as the copyright holder ([#12](https://github.com/Braveheart-Chess/homebrew-tap/issues/12)) ([76e7528](https://github.com/Braveheart-Chess/homebrew-tap/commit/76e75285dd61edd432952b0c4e1397e24426883e))
+
 ## [0.1.2](https://github.com/Braveheart-Chess/homebrew-tap/compare/v0.1.1...v0.1.2) (2026-11-22)
 
 
